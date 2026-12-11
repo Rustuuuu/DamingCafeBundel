@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E3A8A"/><stop offset=".55" stop-color="#0D9488"/><stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="200" cy="200" r="168"/></clipPath>
+    <path id="arcTop" d="M 46 200 A 154 154 0 0 1 354 200"/>
+    <path id="arcBot" d="M 28 200 A 172 172 0 0 0 372 200"/>
+  </defs>
+  <circle cx="200" cy="200" r="194" fill="#FFF7ED"/>
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#0F2A5C" stroke-width="6"/>
+  <g transform="translate(200 200) scale(.8) translate(-200 -200)">
+  <circle cx="200" cy="200" r="174" fill="url(#sky)"/>
+  <g clip-path="url(#c)">
+    <circle cx="200" cy="262" r="62" fill="#FDE047" opacity=".95"/>
+    <circle cx="200" cy="262" r="84" fill="#FDBA74" opacity=".35"/>
+    <path d="M0 262 Q50 248 100 262 T200 262 T300 262 T400 262 V400 H0Z" fill="#0B4F6C"/>
+    <path d="M0 290 Q50 276 100 290 T200 290 T300 290 T400 290 V400 H0Z" fill="#0E7490"/>
+    <path d="M0 318 Q50 304 100 318 T200 318 T300 318 T400 318 V400 H0Z" fill="#06B6D4" opacity=".9"/>
+  </g>
+  <!-- cup -->
+  <g>
+    <path d="M140 170 H260 V210 Q260 262 200 262 Q140 262 140 210Z" fill="#FFFFFF"/>
+    <path d="M260 182 H278 Q298 182 298 204 Q298 226 272 228" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M148 178 H252 V206 Q252 250 200 250 Q148 250 148 206Z" fill="#7C3F1D"/>
+    <path d="M148 178 H252 V190 Q226 198 200 190 Q174 182 148 190Z" fill="#C98B4B"/>
+    <ellipse cx="200" cy="270" rx="74" ry="8" fill="#FFFFFF"/>
+    <path d="M176 150 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M204 150 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M232 150 q-10 -14 0 -28 q10 -14 0 -28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  </g>
+  <circle cx="200" cy="200" r="140" fill="none" stroke="#0F2A5C" stroke-width="3"/>
+  <text font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="26" fill="#0F2A5C" letter-spacing="3">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">CAFE PANTAI</textPath>
+  </text>
+  <text font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="26" fill="#EA580C" letter-spacing="3">
+    <textPath href="#arcBot" startOffset="50%" text-anchor="middle">RADEN INTAN</textPath>
+  </text>
+  <circle cx="22" cy="200" r="0"/>
+</svg>
